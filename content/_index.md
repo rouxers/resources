@@ -32,7 +32,8 @@ Despite Roux being a speedsolving method, it is also a fairly good beginner meth
 - [Neo's insight on recognizing blocks](https://docs.google.com/spreadsheets/d/16Ow0vWEFsGoPAGWD8LSUPrQ_L4BGskEa4gXBAnuGlvk/edit?usp=drivesdk)	
 - [Shadowslice's "Frameworks" tutorial](https://docs.google.com/document/d/1JPLt7uJmPr6sn__4jJxvWsiVTiaexGm1vt95mRtN-6I/edit?usp=drivesdk)
 - [Teoidus's comprehensive inspection tutorial (note that nowadays it is recommended to ""panic find"" a BL edge instead of a DL edge)](https://youtu.be/0Cq3YDud1dA)
-- [Zhouheng's First Block trainers (contains FB, FBLP, and an FB analyzer)](https://onionhoney.github.io/roux-trainers/#fb)	
+- [Zhouheng's First Block trainers (contains FB, FBLP, and an FB analyzer)](https://onionhoney.github.io/roux-trainers/#fb)
+- [Hard Scrambles (with only 7 move FBs or worse, for practice)](https://docs.google.com/spreadsheets/d/1EectP3O_qwQp_2WohbDrlohxhs2ee17sjFfxZr_-D1g/edit?gid=0#gid=0)
 
 ## Second Block
 
@@ -47,24 +48,21 @@ Despite Roux being a speedsolving method, it is also a fairly good beginner meth
 	
 	
 ## Last Six Edges
-
 Note that for sets like EOLR and beyond, it is highly recommended to learn them intuitively, utilizing alternative solutions of what you already know, so doing a different EO for EOLR, a different EOLR for EOLRb, and so on.
-
-- [Teoidus's tutorial for the fundamentals](https://youtu.be/jqa4wcZMq9Y)	
-- [Crys's DFDB tutorial](https://www.youtube.com/watch?v=wvSBSZ_cyzc)	
-- [Roux Reader's guide for avoiding Dots](https://book.rouxers.com/en/lse.html#eolrb-4c-non-cycle-influencing)	
-- [Zhouheng's LSE Trainers](https://onionhoney.github.io/roux-trainers/#eopair)	
-- [Jade's EOLRb Trainer](https://enbyne.tech/tools/EOLRb)
-- [Jade's LSE Trainers (note that the setting for not giving scrambles with Misoriented Centers is currently broken)](https://enbyne.tech/tools/laser)	
-- [Neo's EOLRb algorithms (that are missing in trainers as none are <M, U> gen)](https://cuar03.github.io/web/3x3/EOLRb/index.html)	
 
 {{% details "Edge Orientation (4a) flowchart" %}}
 ![A flowchart for LSE edge orientation.](eo-flowchart.png)
 {{% /details %}}
 
+- [Teoidus's tutorial for the fundamentals](https://youtu.be/jqa4wcZMq9Y)
+
 {{% details "DFDB Written Guide" %}}
 ![A written description for how the DFDB recognition method works.](dfdb-guide.png)
 {{% /details %}}
+
+- [Crys's DFDB tutorial](https://www.youtube.com/watch?v=wvSBSZ_cyzc)	
+- [Roux Reader's guide for avoiding Dots](https://book.rouxers.com/en/lse.html#eolrb-4c-non-cycle-influencing)	
+- [Zhouheng's LSE Trainers](https://onionhoney.github.io/roux-trainers/#eopair)
 
 {{% details "EOLR Docs" %}}
 - [EOLR Doc #1](https://docs.google.com/document/d/1dvGERLfN-0rVwN914HH1zRPHLfdM6d5rPfe0HxOMK08/edit?tab=t.0#heading=h.phjfa966vtn)
@@ -72,13 +70,18 @@ Note that for sets like EOLR and beyond, it is highly recommended to learn them 
 - [Optimal EOLR Spreadsheet](https://docs.google.com/spreadsheets/d/1sLrjfuVFF41es4W371zeKBR1n98-TLXCigrqrRhnjtQ/edit?gid=1330121609#gid=1330121609)
 {{% /details %}}
 
+- [Jade's EOLRb Trainer](https://enbyne.tech/tools/EOLRb)
+- [Jade's LSE Trainers (note that the setting for not giving scrambles with Misoriented Centers is currently broken)](https://enbyne.tech/tools/laser)	
+- [Neo's EOLRb algorithms (that are currently missing in trainers as none are <M, U> gen)](https://cuar03.github.io/web/3x3/EOLRb/index.html)	
+
+
 ## Miscellaneous
 These are unexplored algsets/techniques which could theoretically be used to improve the method.
 
 - [Straughan Recognition (see the Three Sticker Tracking section)](https://sites.google.com/site/athefre/recognition/straughan-recognition)	
 - [TCMLL (algorithms only for OH)](https://docs.google.com/spreadsheets/d/1ucLxYATDLN82UuJuEaDLFuKhaVHlKUaqicId2_LNISA/edit?usp=sharing)	
 - [ACMLL](https://sites.google.com/site/athefre/roux/acmll)	
-- [CEOR (to do CPFB instead of FB, and COLS instead of SBLP)](https://docs.google.com/spreadsheets/d/1F0zPKlARw3GUTODys_wrtfP7cqgzS7Kse_Cwv67XBQA/edit?gid=1547543598#gid=1547543598)	
+- [CEOR (to do CPFB instead of FB, and OCLS instead of SBLP)](https://docs.google.com/spreadsheets/d/1F0zPKlARw3GUTODys_wrtfP7cqgzS7Kse_Cwv67XBQA/edit?gid=1845190001#gid=1845190001&range=I11:N15)	
 
 ## Big Cubes
 
@@ -117,6 +120,7 @@ These are unexplored algsets/techniques which could theoretically be used to imp
 
 - [Athefre's article on the origins and developments of Roux](https://www.cubinghistory.com/3x3/Methods/Roux)
 - [Roux Acronyms and Definitions](https://rouxcubing.com/#/rouxsources?mainTab=4&subTab=5)
+- [Roux Movecount and Statistics](https://docs.google.com/spreadsheets/d/1EectP3O_qwQp_2WohbDrlohxhs2ee17sjFfxZr_-D1g/edit?gid=0#gid=0)
 - [Zhouheng's encounter with Midori](https://youtu.be/pwRMbsdIWHE)
 
 ## Contributing
