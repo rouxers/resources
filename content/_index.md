@@ -33,7 +33,7 @@ Despite Roux being a speedsolving method, it is also a fairly good beginner meth
 - [Shadowslice's "Frameworks" tutorial](https://docs.google.com/document/d/1JPLt7uJmPr6sn__4jJxvWsiVTiaexGm1vt95mRtN-6I/edit?usp=drivesdk)
 - [Teoidus's comprehensive inspection tutorial (note that nowadays it is recommended to ""panic find"" a BL edge instead of a DL edge)](https://youtu.be/0Cq3YDud1dA)
 - [Zhouheng's First Block trainers (contains FB, FBLP, and an FB analyzer)](https://onionhoney.github.io/roux-trainers/#fb)
-- [Hard Scrambles (with only 7 move FBs or worse, for practice)](https://docs.google.com/spreadsheets/d/1EectP3O_qwQp_2WohbDrlohxhs2ee17sjFfxZr_-D1g/edit?gid=0#gid=0)
+- [Hard Scrambles (with only 7 move FBs or worse, for practice)](https://docs.google.com/spreadsheets/d/1MDABjIIyIqLsGRL7PvEy1yUlWH5bQBsMBK-DISk6h8U/edit?gid=0#gid=0)
 
 ## Second Block
 
@@ -44,8 +44,11 @@ Despite Roux being a speedsolving method, it is also a fairly good beginner meth
 ## CMLL
 
 - [List of many CMLL Algorithm Resources (2H and OH)](https://rouxcubing.com/#/rouxsources?mainTab=1&subTab=0)	
-- [James Macdiarmid's insight on recognizing cases from all angles](https://www.youtube.com/watch?v=vwBR-N29t3k)	
-	
+- [James Macdiarmid's insight on recognizing cases from all angles](https://www.youtube.com/watch?v=vwBR-N29t3k)
+
+{{% details "Multi-Angle recognition" %}}
+![A quick visual guide for how to recognize CMLL from all angles.](multi-angle-cmll-recognition-guide.png)
+{{% /details %}}
 	
 ## Last Six Edges
 Note that for sets like EOLR and beyond, it is highly recommended to learn them intuitively, utilizing alternative solutions of what you already know, so doing a different EO for EOLR, a different EOLR for EOLRb, and so on.
