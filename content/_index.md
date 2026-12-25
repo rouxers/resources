@@ -43,7 +43,12 @@ Despite Roux being a speedsolving method, it is also a fairly good beginner meth
 	
 ## CMLL
 
-- [List of many CMLL Algorithm Resources (2H and OH)](https://rouxcubing.com/#/rouxsources?mainTab=1&subTab=0)	
+- [List of many CMLL Algorithm Resources (2H and OH)](https://rouxcubing.com/#/rouxsources?mainTab=1&subTab=0)
+
+{{% details "2-Look CMLL" %}}
+![An image with all 2-Look CMLL algorithms.](two-look-cmll.png)
+{{% /details %}}
+
 - [James Macdiarmid's insight on recognizing cases from all angles](https://www.youtube.com/watch?v=vwBR-N29t3k)
 
 {{% details "Multi-Angle recognition" %}}
